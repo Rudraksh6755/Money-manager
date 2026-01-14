@@ -1,0 +1,22 @@
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d7dfe9;
+  padding: 10px 0;
+}
+
+.transaction-item p {
+  width: 25%;
+  color: #475569;
+}
+
+.transaction-item button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.transaction-item img {
+  width: 20px;
+}

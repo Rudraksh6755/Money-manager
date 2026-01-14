@@ -1,0 +1,44 @@
+.money-details-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.detail-card {
+  width: 30%;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.detail-card img {
+  width: 50px;
+  margin-right: 15px;
+}
+
+.balance-card {
+  background-color: #ecfccb;
+  border: 1px solid #84cc16;
+}
+
+.income-card {
+  background-color: #cffafe;
+  border: 1px solid #06b6d4;
+}
+
+.expenses-card {
+  background-color: #ede9fe;
+  border: 1px solid #7c3aed;
+}
+
+.detail-card p {
+  margin: 0;
+  color: #475569;
+}
+
+.detail-card p:last-child {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1e293b;
+}
